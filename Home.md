@@ -2,7 +2,7 @@
 # Ranking Hope for Salem 2018
 
 
-![](img/10KMedia-Slide-16-9-2018.png)
+![](https://i.imgur.com/u4l71kp.png)
 
 
 ## Presentació
